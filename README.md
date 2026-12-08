@@ -56,7 +56,6 @@ $ gh ssh-key add ~/.ssh/private_key_diego.pub
 - `docker`
 - `git` (umbrella): `github_cli`, `git_config`
 - `meld`
-- `zsh`, `omz`
 - `ufw`
 - `dns`
 - `extensions`, `dock`

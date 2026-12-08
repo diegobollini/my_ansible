@@ -22,8 +22,6 @@
       ansible.builtin.import_tasks: git.yml
     - name: Importar meld.yml
       ansible.builtin.import_tasks: meld.yml
-    - name: Importar zsh.yml
-      ansible.builtin.import_tasks: zsh.yml
     - name: Importar security.yml
       ansible.builtin.import_tasks: security.yml
     - name: Importar network.yml
