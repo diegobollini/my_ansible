@@ -83,6 +83,8 @@
       - mtr
       - hardinfo2
       - screenfetch
+      - fastfetch
+      - btop
   tags: [packages, packages_hardware]
 
 - name: Base - Performance y rendimiento de batería
@@ -97,6 +99,7 @@
       - bleachbit
       - synaptic
       - nala
+      - timeshift
   tags: [packages, packages_performance]
 
 - name: Editor de texto, colorizer, terminal
@@ -109,6 +112,22 @@
       - tmuxp
       - xclip
       - bash-completion
+      - fzf
       - yakuake
       - fonts-firacode
   tags: [packages, packages_dev]
+
+- name: Base - Desinstalar aplicaciones de GNOME que no uso
+  ansible.builtin.apt:
+    name: "{{ packages }}"
+    state: absent
+  vars:
+    packages:
+      - thunderbird
+      - rhythmbox
+      - remmina
+      - gnome-games
+      - gnome-maps
+      - gnome-weather
+      - gnome-calendar
+  tags: [packages, packages_cleanup]
