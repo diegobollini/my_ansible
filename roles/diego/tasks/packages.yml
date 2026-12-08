@@ -82,7 +82,6 @@
       - glances
       - mtr
       - hardinfo2
-      - screenfetch
       - fastfetch
       - btop
   tags: [packages, packages_hardware]
