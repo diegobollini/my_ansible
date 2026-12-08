@@ -8,8 +8,6 @@
       ansible.builtin.import_tasks: browsers.yml
     - name: Importar language.yml
       ansible.builtin.import_tasks: language.yml
-    - name: Importar social.yml
-      ansible.builtin.import_tasks: social.yml
     - name: Importar appearence.yml
       ansible.builtin.import_tasks: appearence.yml
     - name: Importar ssh.yml

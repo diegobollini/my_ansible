@@ -49,7 +49,6 @@ $ gh ssh-key add ~/.ssh/private_key_diego.pub
 - `packages` (umbrella): `packages_system`, `packages_compression`, `packages_other`, `packages_hardware`, `packages_performance`, `packages_dev`
 - `chrome`, `firefox`
 - `language`
-- `telegram`, `discord`
 - `appearence_wallpaper`, `appearence_gnome`
 - `ssh`
 - `code`
