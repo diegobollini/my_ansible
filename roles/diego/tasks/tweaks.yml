@@ -24,7 +24,7 @@
     - name: Tweaks - Instalar gnome extensions con script
       become: true
       become_user: "{{ diego_remote_regular_user }}"
-      ansible.builtin.script: "/tmp/install-gnome-extensions.sh --overwrite --enable {{ diego_gnome_extension_ids | join(' ') }}"
+      ansible.builtin.command: "/tmp/install-gnome-extensions.sh --overwrite --enable {{ diego_gnome_extension_ids | join(' ') }}"
       changed_when: false
       # ids -> https://extensions.gnome.org/extension/<id>/ (ver vars/main.yml)
 
